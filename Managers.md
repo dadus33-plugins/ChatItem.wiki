@@ -4,10 +4,10 @@ Managers are a way to show item in chat. The objective to have multiple manager 
 
 | Manager name | Since | Dependency | Use Packet<sup>1</sup> | Deluxe Chat | Hex colors | Platform |
 | ------------ | ----- | ---------- | ---------------------- |  :---------: | :--------: | -------- |
-|     Both     |  2.1  |      -     |   See others managers  |      ✓      |     ✗     |  Spigot  |
-|     Auto     |  2.1  |      -     |   See others managers  |      ✓      |     ✗     |  Spigot  |
-|    Packet    | 1.4 &-|      -     |          Yes           |      ✓      |     ✗     |  Spigot  |
-|     Chat     |  2.0  |      -     |           No           |      ✗      |     ✗     |  Spigot  |
+|     Both     |  2.1  |      -     |   See others managers  |      ✓      |     ✓     |  Spigot  |
+|     Auto     |  2.1  |      -     |   See others managers  |      ✓      |     ✓     |  Spigot  |
+|    Packet    | 1.4 &-|      -     |          Yes           |      ✓      |     ✓     |  Spigot  |
+|     Chat     |  2.0  |      -     |           No           |      ✗      |     ✓     |  Spigot  |
 
 <sup>1</sup>: Use packets means intercept and edit them. This take some resources. Also, this can be done with plugins like [ProtocolLib](https://www.spigotmc.org/resources/1997/) which is supported..
 
